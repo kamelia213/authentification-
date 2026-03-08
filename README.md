@@ -1,6 +1,6 @@
 # Authentification node
 
-Mini-projet d'authentification (TP) avec Express, EJS et MongoDB Atlas.
+Mini-projet d'authentification (TP) avec Express, REACT et MongoDB Atlas.
 
 ## Description
 Ce projet montre un flux d'authentification simple avec pages EJS, stockage des utilisateurs dans MongoDB et hachage des mots de passe avec bcrypt. Le front (formulaires) est servi depuis `public` et les vues sont dans `src/views`.
